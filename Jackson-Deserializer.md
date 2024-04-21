@@ -33,3 +33,4 @@ Jackson `ObjectMapper`로 매핑이 되지 않으므로,
 
 
 ## 관련 커밋
+>[ ✨FEAT : Apply standard option information when registering product](https://github.com/hyeonwoody/globalMarket-private/commit/bc8b82bdacc67dc8a7f8d90400ac5a5a593e674f)
